@@ -1,0 +1,85 @@
+{
+  "evaluated_at_utc": "2026-12-18T15:21:11.527961+00:00",
+  "test_size": 12734,
+  "train_size": 50936,
+  "selected_model": "tfidf-logistic-regression",
+  "selection_criterion": "highest_held_out_macro_f1",
+  "models": [
+    {
+      "model_key": "tfidf-multinomial-nb",
+      "accuracy": 0.879614,
+      "macro_precision": 0.878236,
+      "macro_recall": 0.88056,
+      "macro_f1": 0.878994,
+      "roc_auc": 0.947441,
+      "brier_score": 0.09222,
+      "per_class": {
+        "FAKE": {
+          "label_id": 0,
+          "precision": 0.905638,
+          "recall": 0.870365,
+          "f1": 0.887651,
+          "support": 6958
+        },
+        "REAL": {
+          "label_id": 1,
+          "precision": 0.850835,
+          "recall": 0.890755,
+          "f1": 0.870337,
+          "support": 5776
+        }
+      },
+      "confusion_matrix": [
+        [
+          6056,
+          902
+        ],
+        [
+          631,
+          5145
+        ]
+      ],
+      "train_time_seconds": 0.31,
+      "eval_time_seconds": 0.18,
+      "classification_report": "              precision    recall  f1-score   support\n\n    FAKE (0)     0.9056    0.8704    0.8877      6958\n    REAL (1)     0.8508    0.8908    0.8703      5776\n\n    accuracy                         0.8796     12734\n   macro avg     0.8782    0.8806    0.8790     12734\nweighted avg     0.8808    0.8796    0.8798     12734\n"
+    },
+    {
+      "model_key": "tfidf-logistic-regression",
+      "accuracy": 0.960814,
+      "macro_precision": 0.960178,
+      "macro_recall": 0.960863,
+      "macro_f1": 0.960503,
+      "roc_auc": 0.993638,
+      "brier_score": 0.035764,
+      "per_class": {
+        "FAKE": {
+          "label_id": 0,
+          "precision": 0.967705,
+          "recall": 0.960333,
+          "f1": 0.964005,
+          "support": 6958
+        },
+        "REAL": {
+          "label_id": 1,
+          "precision": 0.952651,
+          "recall": 0.961392,
+          "f1": 0.957001,
+          "support": 5776
+        }
+      },
+      "confusion_matrix": [
+        [
+          6682,
+          276
+        ],
+        [
+          223,
+          5553
+        ]
+      ],
+      "train_time_seconds": 6.65,
+      "eval_time_seconds": 0.075,
+      "classification_report": "              precision    recall  f1-score   support\n\n    FAKE (0)     0.9677    0.9603    0.9640      6958\n    REAL (1)     0.9527    0.9614    0.9570      5776\n\n    accuracy                         0.9608     12734\n   macro avg     0.9602    0.9609    0.9605     12734\nweighted avg     0.9609    0.9608    0.9608     12734\n"
+    }
+  ]
+}

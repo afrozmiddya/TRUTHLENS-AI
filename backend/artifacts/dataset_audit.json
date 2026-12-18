@@ -1,0 +1,37 @@
+{
+  "total_rows_raw": 72134,
+  "missing_title_count": 558,
+  "missing_text_count": 39,
+  "missing_label_count": 0,
+  "invalid_label_count": 0,
+  "empty_or_too_short_count": 2,
+  "exact_duplicate_count": 8456,
+  "normalized_text_duplicate_count": 8462,
+  "rows_removed_total": 8464,
+  "rows_after_cleaning": 63670,
+  "raw_class_distribution": {
+    "1": 37106,
+    "0": 35028
+  },
+  "clean_class_distribution": {
+    "FAKE (0)": 34789,
+    "REAL (1)": 28881
+  },
+  "text_char_length_stats": {
+    "min": 10,
+    "median": 2522.0,
+    "mean": 3340.22,
+    "p95": 8441.099999999991,
+    "max": 143037
+  },
+  "text_word_count_stats": {
+    "min": 2,
+    "median": 415.0,
+    "mean": 555.22,
+    "p95": 1414.5499999999956,
+    "max": 24244
+  },
+  "source_metadata_available": false,
+  "source_metadata_note": "WELFake CSV contains title, text, and label only; no reliable publisher or timestamp column is present.",
+  "dataset_file_sha256": "665331424230fc452e9482c3547a6a199a2c29745ade8d236950d1d105223773"
+}

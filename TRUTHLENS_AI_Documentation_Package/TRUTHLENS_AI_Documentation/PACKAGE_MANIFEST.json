@@ -1,0 +1,24 @@
+{
+  "package_name": "TRUTHLENS AI Documentation Package",
+  "version": "1.0",
+  "files": [
+    "00_START_HERE.md",
+    "01_PRODUCT_REQUIREMENTS_DOCUMENT.md",
+    "02_SITEMAP_AND_USER_FLOWS.md",
+    "03_EXACT_WEBSITE_CONTENT_SYSTEM.md",
+    "04_TECHNICAL_ARCHITECTURE.md",
+    "05_ML_DATASET_AND_EVALUATION_SPEC.md",
+    "06_API_CONTRACTS.md",
+    "07_DATA_MODEL_AND_STORAGE.md",
+    "08_UI_DESIGN_SYSTEM.md",
+    "09_TESTING_AND_ACCEPTANCE_PLAN.md",
+    "10_DEPLOYMENT_AND_SECURITY_RUNBOOK.md",
+    "11_DEMO_AND_PRESENTATION_PLAN.md",
+    "12_EXECUTION_ROADMAP_AND_AGENT_RULES.md"
+  ],
+  "notes": [
+    "This is a build specification, not evidence that the product has been implemented.",
+    "All example API values are illustrative placeholders.",
+    "Competition context is based on the supplied Doomsnight booklet and submission instructions."
+  ]
+}

@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Datasets & large raw files
+backend/data/*.csv
+backend/data/*.zip
+backend/data/*.parquet
+
+# ML Artifacts (note: metadata.json, metrics.json, and reports are kept; large .joblib kept out of git if >50MB, or tracked via LFS/download script)
+backend/artifacts/*.joblib
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

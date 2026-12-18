@@ -1,0 +1,51 @@
+{
+  "model_name": "tfidf-logistic-regression",
+  "model_version": "1.0.0",
+  "created_at_utc": "2026-12-18T15:21:11.531994+00:00",
+  "dataset_name": "WELFake",
+  "dataset_source": "https://zenodo.org/records/4561253",
+  "dataset_file_sha256": "665331424230fc452e9482c3547a6a199a2c29745ade8d236950d1d105223773",
+  "target_mapping": {
+    "0": "FAKE",
+    "1": "REAL"
+  },
+  "split_method": "stratified_train_test_split",
+  "test_size_fraction": 0.2,
+  "random_seed": 42,
+  "preprocessing_version": "1.0.0",
+  "feature_configuration": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 5,
+    "max_df": 0.95,
+    "max_features": 100000,
+    "sublinear_tf": true,
+    "lowercase": true,
+    "strip_accents": null
+  },
+  "vocabulary_size": 100000,
+  "classifier_configuration": {
+    "C": 1.0,
+    "max_iter": 1000,
+    "random_state": 42,
+    "solver": "lbfgs"
+  },
+  "uncertainty_policy": {
+    "enabled": true,
+    "margin_threshold": 0.15,
+    "description": "Predictions with |P(REAL) - P(FAKE)| < 0.15 (i.e. max class probability < 0.575) are flagged as UNCERTAIN / Needs Further Review."
+  },
+  "package_versions": {
+    "python": "3.13.13",
+    "scikit_learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.2.1",
+    "joblib": "1.4.2"
+  },
+  "artifact_hashes": {
+    "vectorizer.joblib": "803c0a98c052907c54649c88504b8082b476c072b9a6271cb4b63e7bfcdea1e5",
+    "classifier.joblib": "24dc7198cd424ad52f494100ac87dd8364db3b082e8e94ca340df184b8f3e6d8"
+  }
+}

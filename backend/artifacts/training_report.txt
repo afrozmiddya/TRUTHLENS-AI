@@ -1,0 +1,33 @@
+TRUTHLENS AI — MODEL TRAINING & EVALUATION REPORT
+=======================================================
+Timestamp (UTC): 2026-12-18T15:21:11.531994+00:00
+Dataset: WELFake (SHA-256: 665331424230fc452e9482c3547a6a199a2c29745ade8d236950d1d105223773)
+Raw rows: 72,134 | Clean rows: 63,670
+Train size: 50,936 | Test size: 12,734 | Seed: 42
+TF-IDF vocabulary size: 100,000
+
+--- MODEL A: Multinomial Naive Bayes ---
+              precision    recall  f1-score   support
+
+    FAKE (0)     0.9056    0.8704    0.8877      6958
+    REAL (1)     0.8508    0.8908    0.8703      5776
+
+    accuracy                         0.8796     12734
+   macro avg     0.8782    0.8806    0.8790     12734
+weighted avg     0.8808    0.8796    0.8798     12734
+
+Accuracy: 0.8796 | Macro F1: 0.8790 | ROC-AUC: 0.9474
+
+--- MODEL B: Logistic Regression ---
+              precision    recall  f1-score   support
+
+    FAKE (0)     0.9677    0.9603    0.9640      6958
+    REAL (1)     0.9527    0.9614    0.9570      5776
+
+    accuracy                         0.9608     12734
+   macro avg     0.9602    0.9609    0.9605     12734
+weighted avg     0.9609    0.9608    0.9608     12734
+
+Accuracy: 0.9608 | Macro F1: 0.9605 | ROC-AUC: 0.9936
+
+SELECTED MODEL: tfidf-logistic-regression
